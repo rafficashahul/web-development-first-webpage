@@ -1,0 +1,118 @@
+body {
+  background-image: url("pic/coding-background.jpg");
+  background-size:cover;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+main{
+    padding: 30px 20px;
+}
+.logo {
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between; 
+}
+.logo img {
+  width: 65px;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: rgb(18, 17, 17);
+  font-size: 20px;
+}
+.logo{
+    font-size:40px;
+    color: rgb(135, 90, 249);
+}
+.Join-btn {
+  margin: 10px;
+  width: 10%;
+  padding: 12px;
+  background: rgb(135, 90, 249);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-container {
+  display: flex;
+  flex-direction: column;
+  width: 15%;
+  background: hsl(243, 100%, 89%);
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #280336;
+}
+.login-btn {
+  cursor: pointer;
+  border-radius:5px;
+  background-color: rgb(135, 90, 249);
+   border: 1px solid #280336;
+  color:white;
+}
+.content h1 {
+  font-size: 42px;
+  line-height: 1.3;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.content h1 span {
+  color: rgb(135, 90, 249);
+}
+
+.content p {
+  text-decoration: double;
+  margin: 20px 0;
+  line-height: 1.5;
+  font-size: 20px;
+  color: rgb(51, 51, 50);
+}
+.social-icons img {
+  width: 30px;
+  height: auto;
+}
+
+.social-icons a {
+  text-decoration: none;
+  width: 30px;
+  height: 30px;
+  background: white;
+  border-radius: 50%;
+}
+.footer-section h2
+{
+  font-size: 30px;
+  line-height: 1.3;
+  color: #333;
+  margin-bottom: 20px;  
+}
+.footer-section p
+{
+  text-decoration: double;
+  margin: 20px 0;
+  line-height: 1.5;
+  font-size: 20px;
+  color: rgb(51, 51, 50);
+}
+.newsletter-form 
+{
+  background: hsl(243, 100%, 89%);
+  padding: 10px;
+  border-radius: 10px;
+}
+
